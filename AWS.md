@@ -35,6 +35,18 @@ sso_role_name = SystemAdministrator
 
 ### Setting Default Region
 
+#### In the AWS Management Console
+
+1. Log in to the AWS Management Console at `https://sherrill.awsapps.com/start`
+2. In the top navigation bar, click on the **gear/settings icon** (⚙️) next to the region dropdown
+3. Select **"See all user settings"** from the dropdown menu
+4. In the "User Settings" page, scroll to the **"Default Region"** section
+5. Select **EU (Frankfurt) eu-central-1** from the dropdown menu
+6. Click **Save changes**
+7. This setting will persist for all future sessions across AWS services
+
+#### For AWS CLI
+
 Ensure your AWS CLI uses `eu-central-1` as the default region:
 
 1. **Within your profile** (already done in the above configuration)
@@ -55,4 +67,4 @@ To use your AWS credentials in the terminal for local development:
 aws sso login --profile tradingbot-dev
 ```
 
-This command will open a browser window for authentication. Once authenticated, the terminal session will access AWS resources with the permissions defined in the SystemAdministrator role.
+This command will open a browser window for authentication. Once authenticated, the terminal session will have access to AWS resources with the permissions defined in the SystemAdministrator role.
